@@ -1,0 +1,13 @@
+# build helpers and Tableau seed (kept locally)
+tools/
+
+# Excel / Office temp files
+~$*
+*.tmp
+
+# Python
+__pycache__/
+
+# Tableau backups
+*.twbr
+*.tbm

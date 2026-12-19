@@ -1,0 +1,9 @@
+VendorID,VendorName,Category,ContractLeadTimeDays,Items
+V01,Shree Packaging Works,Packaging,7,60
+V02,Apex Steel Components,Raw Materials,14,80
+V03,Nova Electronics Supply,Electronic Components,21,150
+V04,Kaveri Polymers,Raw Materials,10,50
+V05,Bharat Fasteners,Hardware,7,200
+V06,Meridian Chemicals,Chemicals,12,70
+V07,Orion Tooling Co,Hardware,14,120
+V08,Delta Precision Parts,Machined Parts,18,90
