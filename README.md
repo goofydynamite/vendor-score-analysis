@@ -6,6 +6,9 @@ Work in progress. So far:
 
 - `src/generate_data.py` makes a simulated purchase-order dataset: 8 vendors, Jan-Dec 2025, about 1 million order lines.
 - `data/vendor_orders.csv.gz` is the generated order lines, `data/vendors.csv` is the vendor list with contract lead times.
+- `src/summarise.py` rolls the order lines up to one row per vendor per month (`data/vendor_monthly.csv`, 96 rows) and prints the 4 KPIs per vendor: on-time rate, defect rate, price compliance and average lead time.
+
+The monthly file only has counts and sums, so the KPIs worked out from it are exact, and it is small enough for Excel.
 
 Data is simulated and the vendor names are made up.
 
@@ -14,6 +17,7 @@ Data is simulated and the vendor names are made up.
 ```
 pip install -r requirements.txt
 python src/generate_data.py
+python src/summarise.py
 ```
 
-Next: KPIs per vendor, an Excel ranking table, a Tableau dashboard and a written recommendation.
+Next: an Excel ranking table, a Tableau dashboard and a written recommendation.
